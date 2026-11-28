@@ -1,0 +1,4 @@
+{"id":"eval-001","task":"question_answering","input":"What is the capital of France?","reference":"Paris","context":"France is a country in Europe. Its capital city is Paris."}
+{"id":"eval-002","task":"question_answering","input":"Which planet is known as the Red Planet?","reference":"Mars","context":"Mars is often called the Red Planet because iron minerals in its soil oxidize."}
+{"id":"eval-003","task":"summarization","input":"Summarize the passage: Bees pollinate many flowering plants and crops. Their activity supports biodiversity and food production.","reference":"Bees pollinate plants and crops, supporting biodiversity and food production.","context":"Bees pollinate many flowering plants and crops. Their activity supports biodiversity and food production."}
+{"id":"eval-004","task":"classification","input":"Classify the sentiment: The package arrived early and works perfectly.","reference":"positive","context":"The package arrived early and works perfectly."}

@@ -1,0 +1,21 @@
+{
+  "report_name": "illustrative-starter-report",
+  "generated_at": null,
+  "note": "Example values are illustrative placeholders, not measured model results.",
+  "dataset": "datasets/processed/eval_dataset.jsonl",
+  "sample_count": 4,
+  "metrics": {
+    "task_accuracy": 0.75,
+    "groundedness_mean": 0.82,
+    "robustness_mean_similarity": 0.91,
+    "latency_ms": {
+      "mean": 420.0,
+      "p50": 390.0,
+      "p95": 610.0
+    }
+  },
+  "fairness": {
+    "group_count": 4,
+    "review_required": true
+  }
+}

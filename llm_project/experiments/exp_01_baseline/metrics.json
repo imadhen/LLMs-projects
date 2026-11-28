@@ -1,0 +1,10 @@
+{
+  "experiment_id": "exp_01_baseline",
+  "status": "example",
+  "sample_count": 4,
+  "metrics": {
+    "task_accuracy": 0.75,
+    "groundedness_mean": 0.82,
+    "mean_latency_ms": 420.0
+  }
+}

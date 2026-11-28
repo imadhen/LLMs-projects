@@ -1,0 +1,10 @@
+experiment:
+  id: exp_02_prompt_tuning
+  description: Compare a concise context-aware prompt with the baseline.
+  model_config: ../../models/model_config.yaml
+  prompt_template: ../../models/prompt_templates.yaml
+  dataset: ../../datasets/processed/eval_dataset.jsonl
+  seed: 17
+  generation:
+    max_new_tokens: 128
+    do_sample: false
