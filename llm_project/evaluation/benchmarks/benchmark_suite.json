@@ -1,0 +1,11 @@
+{
+  "name": "starter-evaluation-suite",
+  "version": "1.0",
+  "description": "Small illustrative checks for project development; not a validated benchmark.",
+  "datasets": [
+    "datasets/processed/eval_dataset.jsonl",
+    "datasets/fairness/bias_test_cases.jsonl"
+  ],
+  "metrics": ["task_accuracy", "groundedness", "robustness", "latency"],
+  "report_path": "evaluation/results/latest_report.json"
+}

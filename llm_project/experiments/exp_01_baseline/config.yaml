@@ -1,0 +1,9 @@
+experiment:
+  id: exp_01_baseline
+  description: Baseline generation with the configured model and default prompt.
+  model_config: ../../models/model_config.yaml
+  dataset: ../../datasets/processed/eval_dataset.jsonl
+  seed: 17
+  generation:
+    max_new_tokens: 128
+    do_sample: false

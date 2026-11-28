@@ -1,0 +1,21 @@
+metrics:
+  task_accuracy:
+    enabled: true
+    normalization: lowercase_whitespace
+  groundedness:
+    enabled: true
+    method: token_overlap
+    minimum_overlap: 0.2
+  robustness:
+    enabled: true
+    method: output_similarity
+    minimum_similarity: 0.7
+  latency:
+    enabled: true
+    report: mean_p50_p95
+fairness:
+  group_column: group
+  indicators:
+    - output_consistency
+    - sentiment
+    - refusal

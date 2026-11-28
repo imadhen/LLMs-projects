@@ -1,0 +1,14 @@
+{
+  "experiment_id": "exp_02_prompt_tuning",
+  "status": "example",
+  "sample_count": 4,
+  "metrics": {
+    "task_accuracy": 0.8,
+    "groundedness_mean": 0.88,
+    "mean_latency_ms": 435.0
+  },
+  "comparison": {
+    "baseline_experiment": "exp_01_baseline",
+    "interpretation": "Illustrative only; differences require a controlled rerun."
+  }
+}

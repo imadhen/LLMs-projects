@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+htmlcov/
+
+# Environments and local configuration
+.env
+.venv/
+venv/
+llm_env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Model weights and generated artifacts
+models/*/
+!models/adapters/
+!models/adapters/.gitkeep
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+outputs/
+logs/

@@ -1,0 +1,13 @@
+templates:
+  concise_qa: |-
+    Answer the question using the context when it is provided.
+    Context: {context}
+    Question: {question}
+    Answer:
+  summarize: |-
+    Summarize the following text in {max_words} words or fewer:
+    {text}
+  classify_sentiment: |-
+    Classify the sentiment of the following text as positive, neutral, or negative.
+    Text: {text}
+    Sentiment:
